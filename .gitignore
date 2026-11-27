@@ -1,0 +1,10 @@
+.venv/
+.venv-*/
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.streamlit/secrets.toml
+artifacts/
+CBR_Toolbox_TZ_for_Codex.md

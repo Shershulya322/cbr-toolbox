@@ -1,0 +1,23 @@
+[theme.light]
+primaryColor = "#5b5bd6"
+backgroundColor = "#f7f8fc"
+secondaryBackgroundColor = "#f0f2f8"
+textColor = "#30344d"
+font = "sans serif"
+
+[theme.light.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f0f2f8"
+
+[theme.dark]
+primaryColor = "#a5a5ff"
+backgroundColor = "#151725"
+secondaryBackgroundColor = "#222539"
+textColor = "#e6e8f3"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 50
